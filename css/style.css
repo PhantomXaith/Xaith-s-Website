@@ -86,7 +86,7 @@ body{
 }
 
 .menu-image img{
-    margin-right: 128px;
+    /* margin-right: 128px; */
     /* margin-top: 200px; */
 }
 
@@ -363,4 +363,5 @@ form button:hover{
     margin-top: 50px;
     font-size: 15px;
     font-weight: bold;
+
 }
